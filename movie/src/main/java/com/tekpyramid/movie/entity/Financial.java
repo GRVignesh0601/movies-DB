@@ -22,6 +22,7 @@ public class Financial {
     private double revenue;
     private String unit;
     private String currency;
+    private int curr;
 
     @OneToOne(cascade = CascadeType.ALL)
     @JoinColumn(name = "movie_id")
